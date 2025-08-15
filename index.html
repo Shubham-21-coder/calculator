@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>calculator</title> -->
+    <!-- <link rel="stylesheet" href="style.css"> -->
+
+    <style>
+        body {
+            /* background-color: rgb(57, 76, 28); */
+            background-image: url(calculator.jpg);
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+
+        }
+
+        .rows {
+            border: 2px solid rgb(63, 61, 61);
+            border-radius: 8px;
+            height: 45vh;
+            /* background: rgb(49, 55, 54); */
+            width: 27vw;
+            margin-left: 30vw;
+            margin-top: 20vh;
+     
+        }
+
+        .rows {
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-end;
+            gap: 10px;
+        }
+
+
+        .row button {
+            width: 100px;
+            border-radius: 10px;
+            height: 50px;
+            gap: 15px;
+            column-gap: 10px;
+            background-color: rgb(69, 74, 61);
+            color: white;
+
+            font-size: 20px;
+            filter: drop-shadow(1px 1px 20px rgb(142, 134, 134));
+            cursor: pointer;
+        }
+
+        .row button :hover {
+            background-color: rgb(201, 188, 188);
+        }
+        .put{
+            margin: 0;
+            background-color: rgb(201, 188, 188);
+            padding: 20px;
+            font-weight: 700;
+        }
+       button.clr{
+           color: yellowgreen;
+       }
+    </style>
+
+<body>
+    <div class="rows">
+        <!-- <div class="type"><input class="output" type="text">
+        </div> -->
+        <input class="put" type="text">
+        <div class="row row1">
+
+            <button class="clr"><b>AC</b></button>
+            <button class="clr"><b>DEL</b></button>
+            <button class="clr"><b>%</b></button>
+            <button class="clr"><b>/</b></button>
+        </div>
+        <div class="row row2">
+
+            <button><b>7</b></button>
+            <button><b>8</b></button>
+            <button><b>9</b></button>
+            <button class="clr"><b>X</b></button>
+        </div>
+        <div class="row row3">
+
+            <button><b>4</b></button>
+            <button><b>5</b></button>
+            <button><b>6</b></button>
+            <button class="clr"><b>+</b></button>
+        </div>
+        <div class="row row4">
+
+            <button><b>1</b></button>
+            <button><b>2</b></button>
+            <button><b>3</b></button>
+            <button class="clr"><b>-</b></button>
+        </div>
+        <div class="row row5">
+
+            <button><b>*</b></button>
+            <button><b>0</b></button>
+            <button><b>.</b></button>
+            <button class="clr"><b>=</b></button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+
+</body>
+
+</html>

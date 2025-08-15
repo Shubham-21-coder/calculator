@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Calculator</title>
+  <style>
+    body {
+      background-color: rgb(156, 222, 64);
+      margin: 0;
+      padding: 0;
+      font-family: Arial, sans-serif;
+    }
+
+    .rows {
+      border: 2px solid black;
+      border-radius: 8px;
+      height: auto;
+      background: rgb(71, 126, 165);
+      width: 28vw;
+      margin: 20vh auto;
+      padding: 20px;
+      box-sizing: border-box;
+    }
+
+    .row {
+      display: flex;
+      justify-content: space-between;
+      margin-bottom: 10px;
+    }
+
+    .row button {
+      width: 60px;
+      height: 50px;
+      background-color: rgb(85, 103, 116);
+      color: white;
+      font-size: 20px;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    .row button:hover {
+      background-color: rgb(65, 83, 95);
+    }
+
+    /* Responsive design tip */
+    @media screen and (max-width: 768px) {
+      .rows {
+        width: 80vw;
+      }
+
+      .row button {
+        width: 20vw;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="rows">
+    <div class="row">
+      <button><b>AC</b></button>
+      <button><b>DEL</b></button>
+      <button><b>%</b></button>
+      <button><b>/</b></button>
+    </div>
+    <div class="row">
+      <button><b>7</b></button>
+      <button><b>8</b></button>
+      <button><b>9</b></button>
+      <button><b>*</b></button>
+    </div>
+    <div class="row">
+      <button><b>4</b></button>
+      <button><b>5</b></button>
+      <button><b>6</b></button>
+      <button><b>-</b></button>
+    </div>
+    <div class="row">
+      <button><b>1</b></button>
+      <button><b>2</b></button>
+      <button><b>3</b></button>
+      <button><b>+</b></button>
+    </div>
+    <div class="row">
+      <button><b>0</b></button>
+      <button><b>.</b></button>
+      <button><b>=</b></button>
+      <button style="visibility: hidden;"><b>&nbsp;</b></button> <!-- placeholder to align -->
+    </div>
+  </div>
+</body>
+</html>
